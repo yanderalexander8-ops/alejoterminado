@@ -1,0 +1,13 @@
+<div class="formulario">
+  <div class="campo">
+    <label>Nombre</label>
+    <input type="text" [(ngModel)]="nombre" placeholder="Nombre del producto" />
+  </div>
+
+  <div class="campo">
+    <label>Precio</label>
+    <input type="number" [(ngModel)]="precio" placeholder="Precio del producto" />
+  </div>
+
+  <button [disabled]="!formValido" (click)="crear()">Crear</button>
+</div>

@@ -1,0 +1,21 @@
+<div class="pagina">
+  <div class="columna-izquierda">
+    <h2>Lista de productos</h2>
+    <div *ngIf="productos.length === 0">
+      <p> No hay productos registrados.</p>
+    </div>
+    <div *ngIf="productos.length > 0">
+      <div *ngFor="let p of productos" class="producto-item">
+        <div class="producto-info">
+          <span class="nombre">{{ p.nombre }}</span>
+          <span class="precio">$ {{ p.precio }}</span>
+        </div>
+        <button class="btn-eliminar" (click)="eliminar(p.id)">Eliminar</button>
+      </div>
+    </div>
+  </div>
+  <div class="columna-derecha">
+    <h2>Agregar producto</h2>
+    <app-product-form></app-product-form>
+  </div>
+</div>

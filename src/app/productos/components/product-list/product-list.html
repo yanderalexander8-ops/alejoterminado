@@ -1,0 +1,10 @@
+<div *ngIf="getProductos().length === 0" class="empty">
+  <p> No hay productos registrados.</p>
+</div>
+
+<div *ngIf="getProductos().length > 0">
+  <div class="producto-item" *ngFor="let p of getProductos()">
+    <span class="nombre">{{ p.nombre }}</span>
+    <span class="precio">$ {{ p.precio }}</span>
+  </div>
+</div>
